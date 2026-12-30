@@ -1,0 +1,10 @@
+{
+	"schema": 1,
+	"id": "lol-left-stick-controller",
+	"name": "LOL Left Stick Controller",
+	"description": "Centers the left stick of your Xbox controller for a moment after each left click",
+	"repo": "khanhtq2802/lol-left-stick-controller",
+	"exe": "LOL Left Stick Controller.exe",
+	"icon": "hub-icon.svg",
+	"quitTimeoutSeconds": 60
+}

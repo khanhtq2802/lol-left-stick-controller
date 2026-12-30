@@ -1,0 +1,16 @@
+{
+	"name": "lol-left-stick-controller",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Centers the left stick of an Xbox controller for a moment after each left click",
+	"author": "khanhtq1",
+	"license": "MIT",
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"build": "node build.cjs",
+		"test": "node build.cjs test",
+		"release": "node build.cjs release"
+	}
+}
